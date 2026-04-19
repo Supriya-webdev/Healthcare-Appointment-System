@@ -1,0 +1,44 @@
+﻿@model HealthCareSystem.Entities.Patient
+
+<h2>Edit Patient</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="PatientId" />
+
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div>
+        <label>Age</label>
+        <input asp-for="Age" class="form-control" />
+    </div>
+
+    <div>
+        <label>Gender</label>
+        <input asp-for="Gender" class="form-control" />
+    </div>
+
+    <div>
+        <label>Phone</label>
+        <input asp-for="PhoneNumber" class="form-control" />
+    </div>
+
+    <div>
+        <label>Email</label>
+        <input asp-for="Email" class="form-control" />
+    </div>
+
+    <div>
+        <label>Medical Notes</label>
+        <input asp-for="MedicalNotes" class="form-control" />
+    </div>
+
+    <br />
+
+    <button type="submit">Update</button>
+    <a href="/Patient">Cancel</a>
+
+</form>
